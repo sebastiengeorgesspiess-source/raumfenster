@@ -1,8 +1,15 @@
 # Raumfenster
 
+## Zwei eigenständige Unity-Projekte
+
+- **[Raumfenster](SpatialWindowUnity/)** zeigt räumliche Szenen, Stereo-Videos und ein interaktives Herzmodell. Die folgende Anleitung gilt für dieses Projekt.
+- **[Eye Lab](EyeLab/README.md)** kombiniert ein fixierbares Dashboard mit einer optionalen XREAL-Eye-Vorschau. Öffne den Ordner EyeLab separat. Er hat eine eigene [Einrichtung und Testliste](EyeLab/README.md).
+
+## Raumfenster · Überblick
+
 Experimentelle Offline-Demo für **XREAL One Pro, XREAL Eye und Beam Pro** — von Sebastien Spiess.
 
-**Status: Prototyp, kein stabiles Release.** Nach Darstellungsproblemen mit 0.6.1 wurde 0.6.2 installiert; der Nutzer hat die allgemeine Anzeige danach als funktionierend bestätigt. Version 0.7.0 überarbeitet die Bedienung. Ein umfassender Gerätetest der neuen Funktionen steht noch aus. Ein erfolgreicher Build ist kein Nachweis funktionierender Brillenausgabe. Kamera, Stereo-Wiedergabe und Eye-Bewegung brauchen weitere Gerätetests.
+**Status: Prototyp, kein stabiles Release.** Nach Darstellungsproblemen mit 0.6.1 funktionierte die allgemeine Anzeige im Test mit 0.6.2 wieder. Version 0.7.0 überarbeitet die Bedienung. Ein umfassender Gerätetest der neuen Funktionen steht noch aus. Ein erfolgreicher Build ist kein Nachweis funktionierender Brillenausgabe. Kamera, Stereo-Wiedergabe und Eye-Bewegung brauchen weitere Gerätetests.
 
 ## Was das Projekt erprobt
 
